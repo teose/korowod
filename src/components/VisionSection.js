@@ -1,22 +1,26 @@
 import React from 'react';
 import '../styles/VisionSection.css';
+import SectionHeading from './SectionHeading';
+import romb from '../assets/ornamenty/romb-kratka.svg';
+import { ways } from '../data/content';
 
 const VisionSection = () => (
-    <section className="vision background-tint">
-        <h2>Odkryj Naszą Wizję</h2>
-        <p>Jesteśmy wspólnotą, która celebruje różnorodność...</p>
-        <div className="vision-details">
-            <div>
-                <h3>Forma Antykulturowa</h3>
-                <p>Opis...</p>
-            </div>
-            <div>
-                <h3>Alternatywa Społeczna</h3>
-                <p>Opis...</p>
-            </div>
-            <div>
-                <h3>Obrót ku Pozytywności</h3>
-                <p>Opis...</p>
+    <section id="jak-dzialamy" className="section section--pas ways">
+        <div className="container">
+            <SectionHeading
+                center
+                label="Jak działamy"
+                title="Cztery drogi do tradycji"
+                lead="Każdy projekt łączy kilka z tych form. Dobieramy je do miejsca, grupy i celu: od jednodniowego warsztatu po wielodniowe wydarzenie."
+            />
+            <div className="ways__grid">
+                {ways.map((w) => (
+                    <div className="ways__card" key={w.title}>
+                        <img src={romb} alt="" aria-hidden="true" />
+                        <h3>{w.title}</h3>
+                        <p>{w.text}</p>
+                    </div>
+                ))}
             </div>
         </div>
     </section>

@@ -1,98 +1,32 @@
-.vision {
-  background-image: url(../../public/images/pattern_bg.jpg);
-  background-color: #2c2c2c;
-  background-size: contain;
-  
-  color: #fff;
-  padding: 2rem 1rem;
-  text-align: center;
+.ways__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
 }
 
-.vision h2 {
-  font-size: 2rem;
-  margin-bottom: 1.5rem;
+.ways__card {
+  background: var(--len-100);
+  border: 1px solid var(--linia);
+  border-radius: var(--radius-md);
+  padding: 28px 24px;
 }
 
-.vision p {
-  font-size: 1.2rem;
-  margin-bottom: 1.5rem;
+.ways__card img {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 16px;
 }
 
-.vision-details {
-  display: flex;
-  justify-content: space-around;
+.ways__card h3 {
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 28px;
+  margin-bottom: 8px;
 }
 
-.vision-details div {
-  margin: 1rem;
-  padding: 1rem;
-  width: 30%;
-}
-
-.vision-details h3 {
-  font-size: 1.5rem;
-  margin-bottom: 1rem;
-}
-
-.vision-details p {
-  font-size: 1rem;
-}
-
-/* Mobile styles */
-@media (max-width: 768px) {
-  .vision h2 {
-    font-size: 1.5rem;
-  }
-
-  .vision p {
-    font-size: 1rem;
-  }
-
-  .vision-details {
-    flex-direction: column;
-  }
-
-  .vision-details div {
-    width: 100%;
-    margin: 1rem 0;
-  }
-}
-@media(min-width :800px){
-  .vision {
-    background-color: #2c2c2c;
-    color: #fff;
-    padding: 4rem 2rem;
-    text-align: center;
-  }
-  
-  .vision h2 {
-    font-size: 2.5rem;
-    margin-bottom: 2rem;
-  }
-  
-  .vision p {
-    font-size: 1.2rem;
-    margin-bottom: 2rem;
-  }
-  
-  .vision-details {
-    display: flex;
-    justify-content: space-around;
-    align-items: flex-start;
-  }
-  
-  .vision-details div {
-    margin: 1rem;
-    padding: 2rem;
-    width: 30%;
-  }
-  
-  .vision-details h3 {
-    font-size: 1.5rem;
-    margin-bottom: 1.5rem;
-  }
-  
-  .vision-details p {
-    font-size: 1rem;
-  }
+.ways__card p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 26px;
+  color: var(--sadza-60);
 }

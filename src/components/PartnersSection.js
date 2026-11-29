@@ -1,16 +1,17 @@
 import React from 'react';
 import '../styles/PartnersSection.css';
+import { partners } from '../data/content';
 
 const PartnersSection = () => (
-    <section className="partners">
-        <h2>Honorowi Partnerzy</h2>
-        <div className="partner-logos">
-            <div className="partner">Nazwa</div>
-            <div className="partner">Nazwa</div>
-            <div className="partner">Nazwa</div>
-            <div className="partner">Nazwa</div>
-            <div className="partner">Nazwa</div>
-            <div className="partner">Nazwa</div>
+    <section id="partnerzy" className="section section--pas partners">
+        <div className="container">
+            <div className="etykieta">Partnerzy</div>
+            <h2>Działamy razem z</h2>
+            <div className="partners__grid">
+                {partners.map((name) => (
+                    <div className="partners__item" key={name}>{name}</div>
+                ))}
+            </div>
         </div>
     </section>
 );

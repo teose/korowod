@@ -1,68 +1,63 @@
 .hero {
-  background-image: url('../../public/images/hero-background.png');
-  background-size: cover;
-  background-position: center;
-  color: #fff;
-  text-align: center;
-  padding: 4rem 1rem;
+  min-height: 620px;
+  display: flex;
+  align-items: flex-end;
+  background:
+    linear-gradient(180deg, rgba(29, 39, 64, .15) 0%, rgba(29, 39, 64, .86) 100%),
+    url(../assets/zdjecia/noc-kupaly-przewodniczka.jpg) center 28% / cover;
+  color: var(--len-200);
+}
+
+.hero__inner {
+  width: 100%;
+  padding: 96px 24px 72px;
+}
+
+.hero__content {
+  max-width: 720px;
+}
+
+.hero__eyebrow {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--ochra-jasna);
+  margin-bottom: 16px;
 }
 
 .hero h1 {
-  font-size: 2rem;
-  margin-bottom: 1rem;
+  font-weight: 600;
+  font-size: clamp(40px, 5.4vw, 66px);
+  line-height: 1.05;
+  margin-bottom: 20px;
+  text-wrap: balance;
 }
 
 .hero p {
-  font-size: 1.2rem;
-  margin-bottom: 1.5rem;
+  font-size: 20px;
+  line-height: 32px;
+  max-width: 620px;
+  margin: 0 0 32px;
 }
 
-.hero button {
-  background-color: #d32f2f;
-  border: none;
-  color: white;
-  padding: 0.5rem 1rem;
-  font-size: 1rem;
-  cursor: pointer;
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
 }
 
-/* Mobile styles */
 @media (max-width: 768px) {
-  .hero h1 {
-    font-size: 1.5rem;
+  .hero {
+    min-height: 560px;
+  }
+
+  .hero__inner {
+    padding: 72px 20px 56px;
   }
 
   .hero p {
-    font-size: 1rem;
-  }
-}
-/* Desktop Styles */
-@media (min-width: 800px){
-  .hero {
-    background-image: url('../../public/images/hero-background.png');
-    background-size: cover;
-    background-position: center;
-    color: #fff;
-    text-align: center;
-    padding: 5rem 2rem;
-  }
-  
-  .hero h1 {
-    font-size: 3rem;
-    margin-bottom: 2rem;
-  }
-  
-  .hero p {
-    font-size: 1.5rem;
-    margin-bottom: 2rem;
-  }
-  
-  .hero button {
-    background-color: #d32f2f;
-    border: none;
-    color: white;
-    padding: 1rem 2rem;
-    font-size: 1.2rem;
-    cursor: pointer;
+    font-size: 18px;
+    line-height: 29px;
   }
 }

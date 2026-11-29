@@ -1,47 +1,120 @@
-body {
+/* Wspólne elementy: kontener, nagłówki sekcji, przyciski, bordiury */
+
+.container {
+  max-width: var(--szerokosc);
+  margin: 0 auto;
+}
+
+.section {
+  padding: var(--sekcja) 24px;
+}
+
+.section--pas {
+  background: var(--len-300);
+}
+
+.etykieta {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--czerwien);
+  margin-bottom: 12px;
+}
+
+.section-heading {
+  max-width: 720px;
+  margin-bottom: 48px;
+}
+
+.section-heading--center {
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.section-heading__separator {
+  display: block;
+  width: 220px;
+  margin-bottom: 16px;
+}
+
+.section-heading--center .section-heading__separator {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.section-heading h2 {
+  font-weight: 500;
+  font-size: 38px;
+  line-height: 44px;
+  margin-bottom: 16px;
+}
+
+.lead {
+  font-size: 20px;
+  line-height: 32px;
+  color: var(--sadza-60);
   margin: 0;
 }
 
-.App {
-  font-family: 'Nizhegorodsky';
+.btn {
+  display: inline-block;
+  font-family: var(--font-tekst);
+  font-weight: 600;
+  font-size: 16px;
+  line-height: 1.2;
+  padding: 14px 28px;
+  border-radius: var(--radius-pill);
+  text-decoration: none;
+  transition: background-color .15s ease, color .15s ease;
 }
 
-header, section {
-  margin-bottom: 0rem;
+.btn--primary {
+  background: var(--czerwien);
+  color: var(--na-czerwieni);
+  border: 1.5px solid var(--czerwien);
 }
 
-/* Responsive styles */
+.btn--primary:hover {
+  background: var(--czerwien-ciemna);
+  border-color: var(--czerwien-ciemna);
+  color: var(--na-czerwieni);
+}
+
+.btn--ghost-light {
+  color: var(--len-200);
+  border: 1.5px solid var(--len-200);
+}
+
+.btn--ghost-light:hover {
+  background: rgba(245, 238, 226, .12);
+  color: var(--len-200);
+}
+
+.bordiura-luki {
+  height: 42px;
+  background: url(./assets/ornamenty/bordiura-luki.svg) repeat-x left bottom / auto 42px;
+}
+
+.bordiura-krzyzykowa {
+  height: 36px;
+  background: var(--len-200) url(./assets/ornamenty/bordiura-krzyzykowa.svg) repeat-x center / auto 36px;
+}
+
 @media (max-width: 768px) {
-  .header nav ul {
-    flex-direction: column;
+  .section {
+    padding-left: 20px;
+    padding-right: 20px;
   }
 
-  .vision-details {
-    flex-direction: column;
+  .section-heading h2 {
+    font-size: 28px;
+    line-height: 34px;
   }
 
-  .achievement-images, .partner-logos {
-    flex-direction: column;
-  }
-
-  .partner {
-    width: 100%;
-  }
-}
-@media (min-width: 800px) {
-  .header nav ul {
-    flex-direction: row;
-  }
-
-  .vision-details {
-    flex-direction: row;
-  }
-
-  .achievement-images, .partner-logos {
-    flex-direction: row;
-  }
-
-  .partner {
-    width: 18%;
+  .lead {
+    font-size: 18px;
+    line-height: 29px;
   }
 }

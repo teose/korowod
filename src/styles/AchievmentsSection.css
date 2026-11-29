@@ -1,95 +1,105 @@
-.achievements {
-  background-image: url(../../public/images/pattern_bg.jpg);
-  background-color: #2c2c2c;
-  background-size: contain;
-  
-  color: #fff;
-  padding: 2rem 1rem;
-  text-align: center;
-  
-}
-.background-tint {
-  background-color: rgba(48, 47, 47, 0.82);
-  background-blend-mode: multiply;
-}
-.achievment-text {
-
-}
-.achievements h2 {
-  font-size: 2rem;
-  margin-bottom: 1.5rem;
+/* Sekcja "Projekty" (dawniej "Dokonania") */
+.projects__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
 }
 
-.achievements p {
-  font-size: 1.2rem;
-  margin-bottom: 1.5rem;
+.projects__card {
+  background: var(--len-100);
+  border: 1px solid var(--linia);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: box-shadow .2s ease;
 }
 
-.achievement-images {
+.projects__card:hover {
+  box-shadow: var(--cien-karta);
+}
+
+.projects__card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.projects__body {
+  padding: 22px 24px 26px;
+}
+
+.projects__tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  color: var(--len-100);
+  margin-bottom: 12px;
+}
+
+.projects__tag--czerwien { background: var(--czerwien); }
+.projects__tag--ziolo { background: var(--ziolo); }
+.projects__tag--turkus { background: var(--turkus); }
+.projects__tag--glina { background: var(--glina); }
+.projects__tag--noc { background: var(--noc); }
+.projects__tag--ochra { background: var(--ochra); color: var(--sadza); }
+
+.projects__card h3 {
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 28px;
+  margin-bottom: 6px;
+}
+
+.projects__meta {
+  font-size: 14px;
+  line-height: 22px;
+  color: var(--sadza-60);
+  margin-bottom: 10px;
+}
+
+.projects__card p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 26px;
+}
+
+.timeline {
+  list-style: none;
+  margin: 40px 0 0;
+  padding: 0;
+  border-top: 1px solid var(--linia);
+}
+
+.timeline li {
   display: flex;
-  justify-content: space-around;
   flex-wrap: wrap;
-
-  
+  gap: 8px 24px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--linia);
 }
 
-.achievement-images img {
-  margin: 0.5rem;
-  max-width: 45%;
-  height: auto;
+.timeline__date {
+  flex: 0 0 180px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--czerwien);
+  white-space: nowrap;
 }
 
-/* Mobile styles */
-@media (max-width: 768px) {
-  .achievements h2 {
-    font-size: 1.5rem;
-  }
-
-  .achievements p {
-    font-size: 1rem;
-  }
-
-  .achievement-images {
-    flex-direction: column;
-  }
-
-  .achievement-images img {
-    max-width: 100%;
-  }
+.timeline__text {
+  flex: 1 1 320px;
+  min-width: 0;
 }
-@media(min-width:800px){
-  .achievements {
-    background-color: #2c2c2c;
-    color: #fff;
-    padding: 4rem 2rem;
-    text-align: center;
-    display: flex;
-  }
-  .background-tint {
-    background-color: rgba(48, 47, 47, 0.85);
-    background-blend-mode: multiply;
-  }
-  
-  .achievements h2 {
-    font-size: 2.5rem;
-    margin-bottom: 2rem;
-  }
-  
-  .achievements p {
-    font-size: 1.2rem;
-    margin-bottom: 2rem;
-  }
-  
-  .achievement-images {
-    display: flex;
-    justify-content: space-around;
-    align-items: flex-start;
-    
-  }
-  
-  .achievement-images img {
-    margin: 1rem;
-    width: 30%;
-    height: auto;
+
+@media (max-width: 400px) {
+  .projects__grid {
+    grid-template-columns: minmax(0, 1fr);
   }
 }

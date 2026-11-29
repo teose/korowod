@@ -1,54 +1,75 @@
-.contact {
-    background-color: #8B0000;
-    color: #fff;
-    padding: 2rem 1rem;
-    text-align: center;
+/* Stopka z danymi kontaktowymi */
+.footer {
+  padding: 72px 24px 48px;
+}
+
+.footer__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 40px;
+}
+
+.footer p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 28px;
+}
+
+.footer__brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.footer__brand img {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+}
+
+.footer__brand span {
+  font-family: var(--font-naglowki);
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.footer .footer__motto {
+  color: var(--sadza-60);
+  line-height: 26px;
+  margin-bottom: 12px;
+}
+
+.footer .footer__small {
+  font-size: 14px;
+  line-height: 22px;
+  color: var(--sadza-60);
+}
+
+.footer__label {
+  font-family: var(--font-tekst);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 28px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.footer .footer__muted {
+  color: var(--sadza-60);
+}
+
+.footer__bottom {
+  margin-top: 48px;
+  padding-top: 20px;
+  border-top: 1px solid var(--linia);
+  font-size: 14px;
+  color: var(--sadza-60);
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 56px 20px 40px;
   }
-  
-  .contact h2 {
-    font-size: 1.5rem;
-    margin-bottom: 1.5rem;
-  }
-  
-  .contact p {
-    font-size: 1rem;
-    margin-bottom: 1.5rem;
-  }
-  
-  .contact ul {
-    list-style: none;
-    padding: 0;
-  }
-  
-  .contact ul li {
-    margin: 0.5rem 0;
-  }
-  @media (min-width: 800px){
-    contact {
-      background-color: #8b0000;
-      color: #fff;
-      padding: 4rem 2rem;
-      text-align: center;
-    }
-    
-    .contact h2 {
-      font-size: 2.5rem;
-      margin-bottom: 2rem;
-    }
-    
-    .contact p {
-      font-size: 1.2rem;
-      margin-bottom: 2rem;
-    }
-  }
-  .pattern-background {
-    background-image: url('../../public/images/pattern-divider.jpg');
-    background-size: cover;
-    background-repeat: no-repeat;
-    height: 50px; /* Adjust height as needed */
-    position: relative;
-    top: -35px;
-    left: -16px;
-    width: 100vw;
-    z-index: 1;
-  }
+}
