@@ -19,6 +19,7 @@ const VisionSection = () => (
                         <img src={romb} alt="" aria-hidden="true" />
                         <h3>{w.title}</h3>
                         <p>{w.text}</p>
+                        {w.link && <a className="ways__link" href={w.link.href}>{w.link.label} →</a>}
                     </div>
                 ))}
             </div>

@@ -30,3 +30,20 @@
   line-height: 26px;
   color: var(--sadza-60);
 }
+
+.ways__card {
+  display: flex;
+  flex-direction: column;
+}
+
+.ways__link {
+  margin-top: 16px;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 22px;
+  text-decoration: none;
+}
+
+.ways__link:hover {
+  text-decoration: underline;
+}

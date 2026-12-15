@@ -10,6 +10,8 @@ export const navLinks = [
     { href: '#projekty', label: 'Projekty' },
     { href: '#partnerzy', label: 'Partnerzy' },
     { href: '#kontakt', label: 'Kontakt' },
+    // osobna, statyczna podstrona z public/niebo-nad-stolem (ścieżka względna działa też przy hostingu w podfolderze)
+    { href: 'niebo-nad-stolem/', label: 'Niebo nad stołem', highlight: true },
 ];
 
 export const pillars = [
@@ -39,6 +41,7 @@ export const ways = [
     {
         title: 'Rękodzieło',
         text: 'Pisanki, pająki ze słomy, wianki i lalki obrzędowe. Praca rąk razem z opowieścią o znaczeniu.',
+        link: { href: 'niebo-nad-stolem/', label: 'Zrób pająka w domu: przewodnik „Niebo nad stołem”' },
     },
     {
         title: 'Obrzędy',

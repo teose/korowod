@@ -12,6 +12,7 @@
 }
 
 .header__inner {
+  max-width: 1296px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -20,6 +21,7 @@
 }
 
 .header__brand {
+  flex: none;
   display: flex;
   align-items: center;
   gap: 12px;
@@ -48,7 +50,7 @@
 .header__nav {
   display: flex;
   align-items: center;
-  gap: 28px;
+  gap: 18px;
 }
 
 .header__link {
@@ -57,12 +59,20 @@
   text-decoration: none;
   font-size: 13px;
   font-weight: 600;
-  letter-spacing: 2px;
+  letter-spacing: 1.6px;
   text-transform: uppercase;
 }
 
 .header__link:hover {
   color: var(--czerwien);
+}
+
+.header__link--highlight {
+  color: var(--czerwien);
+}
+
+.header__link--highlight:hover {
+  color: var(--czerwien-ciemna);
 }
 
 .header__cta {
@@ -109,8 +119,8 @@
 .header__toggle-bars::before { top: -5px; }
 .header__toggle-bars::after { top: 5px; }
 
-/* Menu mobilne (Fraunces + Work Sans potrzebują ok. 1140px na pełne menu) */
-@media (max-width: 1140px) {
+/* Menu mobilne (Fraunces + Work Sans potrzebują ok. 1320px na pełne menu z 6 linkami) */
+@media (max-width: 1320px) {
   .header__inner {
     flex-wrap: wrap;
     padding: 12px 20px;

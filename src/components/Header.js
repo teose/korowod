@@ -33,7 +33,12 @@ const Header = () => {
                         aria-label="Menu główne"
                     >
                         {navLinks.map((link) => (
-                            <a key={link.href} className="header__link" href={link.href} onClick={close}>
+                            <a
+                                key={link.href}
+                                className={`header__link${link.highlight ? ' header__link--highlight' : ''}`}
+                                href={link.href}
+                                onClick={close}
+                            >
                                 {link.label}
                             </a>
                         ))}
